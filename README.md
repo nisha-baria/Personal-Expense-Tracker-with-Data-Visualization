@@ -24,7 +24,7 @@ Libraries: Pandas (Data manipulation), Plotly (Interactive charts)
 Storage: CSV-based data persistence
 
 # 📁 Project Structure
-``Plaintext
+```Plaintext
 ├── app.py              # Main application logic
 ├── data/
 │   └── expenses.csv    # Live transaction database
